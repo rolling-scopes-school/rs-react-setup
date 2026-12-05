@@ -28,7 +28,8 @@ before/after numbers in `PERFORMANCE.md` — **with an AI assistant coaching you
 
 3. Work on your branch, commit, and push it to **your** repository.
 4. **Open a pull request from your branch into `performance`** in your repository. That PR is what gets
-   reviewed.
+   reviewed. Its description is pre-filled from `.github/pull_request_template.md` (task link, screenshot,
+   date, self-check score) — fill it in.
 
 ### Branch rules
 

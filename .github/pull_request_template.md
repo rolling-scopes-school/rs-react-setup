@@ -1,38 +1,29 @@
-#### Title of Pull Request
+<!--
+  Pull Request requirements: https://rs.school/docs/mentoring/pull-request-review-process#pull-request-requirements-pr
+  Open this PR from `performance_{your-github-account}` into `performance` — never into `main`.
+  Mark each item: [x] done · [±] partly done (write the points) · [ ] not done.
+-->
 
-<!-- ✍️ Provide a concise and informative title for your pull request -->
+1. Task: https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/performance/performance.md
+2. Screenshot:
+   <!-- 📸 drag-and-drop a screenshot of the result here -->
+3. Deployment: <!-- 🔗 URL -->
+4. Done DD.MM.YYYY / deadline DD.MM.YYYY
+5. Score: \_\_\_ / 100
 
-#### 🤔 This is a
+- Phase 1: Initial profiling / baseline (\_\_ / 15)
+  - [ ] Unoptimized app profiled for sort, search, change year and toggle columns; commit/render durations and flame charts documented with screenshots in `PERFORMANCE.md` (15)
+- Phase 2: Apply optimizations (\_\_ / 70)
+  - [ ] `useMemo` for computed values (12)
+  - [ ] `useCallback` for handlers (12)
+  - [ ] `React.memo` to cut unnecessary re-renders (12)
+  - [ ] Correct keys for all lists/tables (12)
+  - [ ] Virtualization for the large list (22)
+- Phase 3: Final profiling / comparison (\_\_ / 15)
+  - [ ] Same interactions re-profiled, compared to baseline in `PERFORMANCE.md` with screenshots, % improvement computed per metric (15)
 
-- [ ] 🌟 New task
-- [ ] 🌐 New module
-- [ ] ⚙️ Update to an existing task
-- [ ] 🔧 Update to an existing module
-- [ ] 🔗 Update or addition of external resources or links
-- [ ] 🐛 Fix in a task or related content
-- [ ] 🛠 Fix in a module or related content
-- [ ] ✏️ Fixed a typo or grammatical error
-- [ ] 🔗 Fixed a broken link
-- [ ] ❓ Other (specify: **\*\*\*\***\_\_\_\_**\*\*\*\***)
+Penalties (check any that apply):
 
-#### Description
-
-- **Brief Overview:**
-  <!-- 📖 Summarize the changes made and the problem or enhancement addressed -->
-- **Implementation Approach:**
-  <!-- 💭 Explain your approach to solving the issue or implementing the feature -->
-
-#### Additional Information
-
-- **Screenshots/Links:**
-  <!-- 📸 Include any relevant screenshots or links to documentation or discussions -->
-- [ ] Related Issues:
-
-<!-- 🔗 Mention any related issues or pull requests if applicable -->
-
-#### Checklist
-
-- [ ] ✅ I have performed a self-review of my own code.
-- [ ] 📝 I have commented my code, particularly in hard-to-understand areas.
-- [ ] 🔧 I have made corresponding changes to the documentation (if applicable).
-- [ ] 🚫 My changes generate no new warnings or errors.
+- [ ] No performance report (`PERFORMANCE.md`) (-100)
+- [ ] React Compiler / automatic memoization used (-50)
+- [ ] No `CHANGELOG.md` (-90)

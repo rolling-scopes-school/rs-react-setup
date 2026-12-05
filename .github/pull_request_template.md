@@ -1,7 +1,8 @@
 <!--
-  Pull Request requirements: https://rs.school/docs/mentoring/pull-request-review-process#pull-request-requirements-pr
+  Pull Request requirements: https://rs.school/docs/short-track/pull-request-requirements
   Open this PR from `performance_{your-github-account}` into `performance` — never into `main`.
   Mark each item: [x] done · [±] partly done (write the points) · [ ] not done.
+  The PR must not contain commented code or leftover/irrelevant files (auto-generated code, node_modules, etc.).
 -->
 
 1. Task: https://github.com/rolling-scopes-school/tasks/blob/master/react/modules/tasks/performance/performance.md
